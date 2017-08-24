@@ -1,4 +1,4 @@
-Development Environment
+**Development Environment**
 
 Requires Java 8 or higher
 Requires Node.js v6.11.x or higher (just use the latest available version so you get a newer version of npm)
@@ -9,7 +9,7 @@ Training Wheels leverages Maven and npm for dependency management.
 
 For all dependencies, please consult the pom.xml and package.json
 
-Environment Variables
+**Environment Variables**
 
 These must be set prior to running the program. Ask your team lead for their values.
 
