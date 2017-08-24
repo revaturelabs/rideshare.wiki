@@ -11,6 +11,7 @@ The application server sends a request to https://slack.com/api/oauth.access wit
 The server sends a request to https://slack.com/api/users.identity with the access token obtained from Slack and receives the identity of the user from Slack.
 An authentication object is generated using the user's identity obtained from Slack. The authenticated principal is set as the user's Slack Id by a custom RidesharePrincipalExtractor. The RideshareAuthoritiesExtractor determines the user's roles by obtaining them from the database for returning users or using the default USER role for newcomers.
 After a user has been authenticated, a JSON web token containing the account information and identity of the user is created and signed then sent to the client application.
+
 **Authorization**
 
 Which API resources a user can access is determined by the roles that user has. Currently, the only available roles are USER and ADMIN. All users are granted the USER role unless they have been banned from the application by an administrator. Administrators are additionally granted the ADMIN role. Banned users have no roles. Access permissions are specified for all API resource URIs in WebSecurityConfig.java.
