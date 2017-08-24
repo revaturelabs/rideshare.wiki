@@ -1,4 +1,4 @@
-Architecture and Development
+**Architecture and Development**
 
 The client-side application is implemented using HTML5, CSS3, and AngularJS. Babel enables the use of modern (ECMAScript 6/2015+) JavaScript during development while still supporting older browsers. Npm and webpack are leveraged to facilitate better code organization and easy management of third-party JavaScript dependencies. The index.html file is the only document served by the Spring Boot application, and it's just an empty document that loads the bundled client application that is produced by webpack.
 
@@ -24,7 +24,7 @@ google maps api stuff here too The Google Maps API was utilized to provide a map
 
 [uml img]
 
-Technologies
+**Technologies**
 
 HTML5
 AngularJS
