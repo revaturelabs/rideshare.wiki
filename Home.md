@@ -7,8 +7,8 @@ Administrators can view a list of all rides that have occurred, add and remove p
 
 A Slack integration is available that allows power users to create offers and requests from within Slack.
 
-Development & Conventions
+**Development & Conventions**
+[Development Process](https://github.com/rideshare1707/rideshare/wiki/Development-Process)
 
 
-
-Architecture
+**Architecture**
