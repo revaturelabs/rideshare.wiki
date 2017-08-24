@@ -13,13 +13,17 @@ For all dependencies, please consult the pom.xml and package.json
 
 These must be set prior to running the program. Ask your team lead for their values.
 
+you get these values when you set up your database
 * RIDESHARE_DATABASE_URL
 * RIDESHARE_DATABASE_USERNAME
 * RIDESHARE_DATABASE_PASSWORD
+these are SSL values
 * RIDESHARE_KEYSTORE_NAME
 * RIDESHARE_KEYSTORE_PASSWORD
+you get these values when you setup your slack app
 * RIDESHARE_SLACK_ID
 * RIDESHARE_SLACK_SECRET
 * RIDESHARE_SLACK_VERIFICATION
 * RIDESHARE_SLACK_TEAM
+Required for JWT
 * RIDESHARE_JWT_SECRET
