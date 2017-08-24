@@ -20,10 +20,12 @@ you get these values when you set up your database
 these are SSL values
 * RIDESHARE_KEYSTORE_NAME
 * RIDESHARE_KEYSTORE_PASSWORD
+
 you get these values when you setup your slack app
 * RIDESHARE_SLACK_ID
 * RIDESHARE_SLACK_SECRET
 * RIDESHARE_SLACK_VERIFICATION
 * RIDESHARE_SLACK_TEAM
+
 Required for JWT
 * RIDESHARE_JWT_SECRET
