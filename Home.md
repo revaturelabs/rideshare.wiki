@@ -9,24 +9,24 @@ A Slack integration is available that allows power users to create offers and re
 
 **Development & Conventions**
 
-[Development Process](https://github.com/rideshare1707/rideshare/wiki/Development-Process)
+* [Development Process](https://github.com/rideshare1707/rideshare/wiki/Development-Process)
 
-[Environment](https://github.com/rideshare1707/rideshare/wiki/Environment)
+* [Environment](https://github.com/rideshare1707/rideshare/wiki/Environment)
 
-[Production Environment](https://github.com/rideshare1707/rideshare/wiki/Production-Environment)
+* [Production Environment](https://github.com/rideshare1707/rideshare/wiki/Production-Environment)
 
-[Issue Tracking](https://github.com/rideshare1707/rideshare/wiki/Issue-Tracking)
+* [Issue Tracking](https://github.com/rideshare1707/rideshare/wiki/Issue-Tracking)
 
 **Architecture**
 
-[Overview](https://github.com/rideshare1707/rideshare/wiki/Overview)
+* [Overview](https://github.com/rideshare1707/rideshare/wiki/Overview)
 
-[Client-side](https://github.com/rideshare1707/rideshare/wiki/Client-side)
+* [Client-side](https://github.com/rideshare1707/rideshare/wiki/Client-side)
 
-[Server-Side](https://github.com/rideshare1707/rideshare/wiki/Server-Side)
+* [Server-Side](https://github.com/rideshare1707/rideshare/wiki/Server-Side)
 
-[Slack](https://github.com/rideshare1707/rideshare/wiki/Slack)
+* [Slack](https://github.com/rideshare1707/rideshare/wiki/Slack)
 
-[Database](https://github.com/rideshare1707/rideshare/wiki/Database)
+* [Database](https://github.com/rideshare1707/rideshare/wiki/Database)
 
-[Security](https://github.com/rideshare1707/rideshare/wiki/Security)
+* [Security](https://github.com/rideshare1707/rideshare/wiki/Security)
