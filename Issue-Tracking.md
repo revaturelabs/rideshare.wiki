@@ -25,6 +25,7 @@ When a new issue is raised, the application support team must respond by attachi
 * High: The issue prevents the user from performing tasks within the application with no known workaround. The issue must be resolved by the next release. Usually used to describe a feature that has been released but is no longer functioning properly. Examples include user input being lost, unaccessible features or views, or null/inaccurate data in reports.
 * Medium: The issue does not interfere with the user's duties and generally have little impact. Includes bugs where a reasonable workaround exists. The issue should be resolved by the next release as time and resources permit. Usually used to describe UI layout problems, code cleaning and enhancements, and refactoring duties. Examples include CSS positioning, missing automation tests, and other issue that are not client-facing.
 * Low: The issue has significantly low impact to the operations of the application. The issue should be resolved as time and resources permit. Usually used to describe cosmetic flaws outside of client-facing modules. Examples include typographical erorrs, formatting issues, and remaining TODO comments.
-* Completion
+
+Completion
 
 Create a separate branch to keep your work isolated from development and production code. When a fix is made, comment on the ticket to explain the solution, attaching any screenshots if applicable. Once the ticket has been resolved and approved by a team lead, close the ticket.
