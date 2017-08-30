@@ -20,7 +20,7 @@ When creating Bootstrap elements, make sure elements on the same page have uniqu
 
 When using an accordion with ng-repeat, the data-target and id of the collapsible div both need to be unique. The best way to autogenerate an id is to use of AngularJS Expression bindings so the id of the current element will be placed into the tag.
 
-google maps api stuff here too The Google Maps API was utilized to provide a map view of routes and common points of interest, as well as for maintaining the coordinates of locations. You can learn more about the Geocoding API, which was used for latitude and longitude retrieval, [here](https://developers.google.com/maps/documentation/geocoding/start).
+The Google Maps API was utilized to provide a map view of routes and common points of interest, as well as for maintaining the coordinates of locations. You can learn more about the Geocoding API, which was used for latitude and longitude retrieval, [here](https://developers.google.com/maps/documentation/geocoding/start).
 
 [uml img]
 
