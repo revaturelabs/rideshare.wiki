@@ -2,6 +2,7 @@
 
 This is a multi-tiered web application built on the Spring Boot framework.
 
-Oracle Database Hibernate Spring Data AngularJS
-
-[pic??]
+* Oracle Database 
+* Hibernate 
+* Spring Data 
+* AngularJS
